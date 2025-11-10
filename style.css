@@ -1,0 +1,76 @@
+body {
+      font-family: "Poppins", sans-serif;
+      background: #0a0a0a;
+      color: white;
+      margin: 0;
+    }
+
+    header {
+      background: #111;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      color: #00aaff;
+      text-decoration: none;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: #00aaff;
+    }
+
+    main {
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    form {
+      background: #111;
+      padding: 20px;
+      max-width: 500px;
+      margin: auto;
+      border-radius: 12px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    button {
+      background: #00aaff;
+      color: white;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .success {
+      background: #28a745;
+      padding: 10px;
+      border-radius: 8px;
+      display: none;
+    }
+
+    .error {
+      background: #ff4d4d;
+      padding: 10px;
+      border-radius: 8px;
+      display: none;
+    }
